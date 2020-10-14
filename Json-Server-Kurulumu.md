@@ -1,0 +1,1 @@
+https://medium.com/@mustafayumurtac/json-server-ile-json-sunucusu-olu%C5%9Fturma-fake-api-4090537691a1
